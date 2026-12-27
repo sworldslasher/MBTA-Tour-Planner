@@ -30,7 +30,7 @@ chmod +x MBTATourPlanner
 If the archive creates a folder, cd into it before running the last two commands.
 
 Credits
-Schedules: MBTA GTFS
-Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
-Search: Photon
-Not affiliated with the MBTA.
+- Schedules: MBTA, various RTAs, RIPTA
+- Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
+- Search: Photon
+- Not affiliated with the MBTA.
