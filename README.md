@@ -32,7 +32,5 @@ If the archive creates a folder, cd into it before running the last two commands
 Credits
 Schedules: MBTA GTFS
 Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
-name,mon,tue,wed,thu,fri,sat,sun
-Adams Street,10:00-18:00,10:00-18:00,12:00-20:00,10:00-18:00,09:00-17:00,09:00-17:00,closed
 Search: Photon
 Not affiliated with the MBTA.
