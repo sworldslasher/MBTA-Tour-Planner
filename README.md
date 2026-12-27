@@ -10,7 +10,7 @@ Multi-stop public transit planner for the MBTA, RIPTA, and Massachusetts RTAs
 - Map of Route
 - Export as .txt or .kml
 
-Install
+## Installation 
 Windows
 1. Download MBTATourPlannerSetup.exe and run it. Setup adds Desktop and Start menu
 shortcuts.
