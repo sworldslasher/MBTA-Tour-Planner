@@ -13,15 +13,15 @@ Multi-stop public transit planner for the MBTA, RIPTA, and Massachusetts RTAs
 ## Installation 
 Windows
 1. Download MBTATourPlannerSetup.exe and run it. Setup adds Desktop and Start menu
-shortcuts.
+shortcuts
 2. Open MBTA Tour Planner. Windows may show a warning for apps from an
-unrecognized publisher.
+unrecognized publisher
 
 macOS
-1. Download the Mac version and unzip it if needed.
-2. Drag the .app into Applications and open it.
+1. Download the Mac version and unzip it if needed
+2. Drag the .app into Applications and open it
 3. If macOS blocks it, try opening it once, then go to System Settings → Privacy &
-Security and choose Open Anyway.
+Security and choose Open Anyway
 
 Linux
 1. Download the .tar.gz file.
@@ -29,9 +29,9 @@ Linux
 tar -xzf MBTATourPlanner.tar.gz
 chmod +x MBTATourPlanner
 ./MBTATourPlanner
-If the archive creates a folder, cd into it before running the last two commands.
+If the archive creates a folder, cd into it before running the last two commands
 
-Credits
+## Credits
 - Schedules: MBTA, various RTAs, RIPTA
 - Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
 - Search: Photon
