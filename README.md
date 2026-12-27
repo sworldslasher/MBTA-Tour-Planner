@@ -1,7 +1,7 @@
 # MBTA-Tour-Planner
 Multi-stop public transit planner for the MBTA, RIPTA, and Massachusetts RTAs
 
-Features
+##Features
 - Set the number of days, or leave it blank to use as few as possible
 - Choose the start time, location, maximum day length and minutes spent at each stop
 - Set hour for each location
