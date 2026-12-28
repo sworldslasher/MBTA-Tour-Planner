@@ -17,20 +17,6 @@ shortcuts
 2. Open MBTA Tour Planner. Windows may show a warning for apps from an
 unrecognized publisher
 
-macOS
-1. Download the Mac version and unzip it if needed
-2. Drag the .app into Applications and open it
-3. If macOS blocks it, try opening it once, then go to System Settings → Privacy &
-Security and choose Open Anyway
-
-Linux
-1. Download the .tar.gz file.
-2. Extract it, then run the app (use the actual file names):
-tar -xzf MBTATourPlanner.tar.gz
-chmod +x MBTATourPlanner
-./MBTATourPlanner
-If the archive creates a folder, cd into it before running the last two commands
-
 ## Credits
 - Schedules: MBTA, various RTAs, RIPTA
 - Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
