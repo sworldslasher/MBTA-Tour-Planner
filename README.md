@@ -14,11 +14,10 @@ Multi-stop public transit planner for the MBTA, RIPTA, and Massachusetts RTAs
 Windows
 1. Download MBTATourPlannerSetup.exe and run it. Setup adds Desktop and Start menu
 shortcuts
-2. Open MBTA Tour Planner. Windows may show a warning for apps from an
-unrecognized publisher
+2. Open MBTA Tour Planner. Windows may show a warning for app
 
 ## Credits
 - Schedules: MBTA, various RTAs, RIPTA
 - Maps: Leaflet, MapLibre, OpenFreeMap, © OpenMapTiles, data from OpenStreetMap
 - Search: Photon
-- Not affiliated with the MBTA.
+- Not affiliated with the MBTA
